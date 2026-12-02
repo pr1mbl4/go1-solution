@@ -48,7 +48,10 @@ controller_server:
       use_cost_regulated_linear_velocity_scaling: true
       regulated_linear_scaling_min_radius: 0.6
       regulated_linear_scaling_min_speed: 0.10
-      use_rotate_to_heading: false
+      # rotate_to_heading включён: цель позади робота (в т.ч. повторная
+      # инициализационная цель (0,0) после начала движения) иначе не
+      # достигается — контроллер без разворота и реверса зависает
+      use_rotate_to_heading: true
       allow_reversing: false
 
 local_costmap:

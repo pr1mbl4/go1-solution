@@ -20,5 +20,8 @@ setup(
     maintainer_email='evg.gazarova@mail.ru',
     description='Nav2 and SLAM for Go1',
     license='MIT',
-    entry_points={'console_scripts': ['goal_relay = go1_nav.goal_relay:main']},
+    entry_points={'console_scripts': [
+        'goal_relay = go1_nav.goal_relay:main',
+        'tf_watchdog = go1_nav.tf_watchdog:main',
+    ]},
 )
